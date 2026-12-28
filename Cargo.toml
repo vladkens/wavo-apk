@@ -1,0 +1,18 @@
+[package]
+name = "wavo-apk"
+version = "0.1.0"
+edition = "2024"
+description = "Your own voice typing in Gboard: speech becomes text on the phone, offline."
+license = "MIT"
+repository = "https://github.com/vladkens/wavo-apk"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+android_logger = "0.15.1"
+jni = "0.22.5"
+log = "0.4.35"
+ndk = { version = "0.9.0", features = ["audio"] }
+wavo = { version = "0.11.0", default-features = false, features = ["hub"] }

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="about">Диктовка вместо микрофона клавиатуры. Речь распознаётся на телефоне.</string>
+  <string name="need_mic">Чтобы слышать тебя, Wavo нужен микрофон.</string>
+  <string name="need_service">Включи Wavo в специальных возможностях: он кладёт кнопку поверх микрофона клавиатуры и вводит текст.</string>
+  <string name="allow">Разрешить</string>
+  <string name="open_settings">Открыть настройки</string>
+  <string name="try_it">Попробуй: нажми микрофон на клавиатуре</string>
+  <string name="models">Модель распознавания</string>
+  <string name="delete">Удалить</string>
+  <string name="failed">Не скачалось, нажми ещё раз</string>
+  <string name="language">Язык</string>
+  <string name="any_language">Любой</string>
+  <string name="slow">медленно</string>
+  <string name="bare">без знаков препинания</string>
+  <plurals name="languages">
+    <item quantity="one">%d язык</item>
+    <item quantity="few">%d языка</item>
+    <item quantity="many">%d языков</item>
+    <item quantity="other">%d языка</item>
+  </plurals>
+  <string name="size">%1$d МБ</string>
+  <string name="dictate">Диктовать</string>
+  <string name="link_github">GitHub</string>
+  <string name="link_desktop">Для компьютера</string>
+  <string name="compare">Сравнить модели</string>
+  <string name="link_bug">Нашёл ошибку</string>
+  <string name="advised">СОВЕТУЮ</string>
+  <string name="which_model">Модель превращает речь в текст, хватит одной. Выбери свой язык, и лучшая для него будет первой.</string>
+  <plurals name="errors">
+    <item quantity="one">%d ошибка на 100 слов</item>
+    <item quantity="few">%d ошибки на 100 слов</item>
+    <item quantity="many">%d ошибок на 100 слов</item>
+    <item quantity="other">%d ошибки на 100 слов</item>
+  </plurals>
+</resources>

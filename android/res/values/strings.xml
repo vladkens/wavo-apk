@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="about">Dictation in place of the keyboard\'s microphone. Speech is recognized on the phone.</string>
+  <string name="need_mic">Wavo needs the microphone to hear you.</string>
+  <string name="need_service">Turn on Wavo in the accessibility settings: it puts the button over the keyboard\'s microphone and types the text.</string>
+  <string name="allow">Allow</string>
+  <string name="open_settings">Open settings</string>
+  <string name="try_it">Try it: tap the microphone on the keyboard</string>
+  <string name="models">Speech model</string>
+  <string name="delete">Delete</string>
+  <string name="failed">Download failed, tap to try again</string>
+  <string name="language">Language</string>
+  <string name="any_language">Any</string>
+  <string name="slow">slow</string>
+  <string name="bare">no punctuation</string>
+  <plurals name="languages">
+    <item quantity="one">%d language</item>
+    <item quantity="other">%d languages</item>
+  </plurals>
+  <string name="size">%1$d MB</string>
+  <string name="dictate">Dictate</string>
+  <string name="link_github">GitHub</string>
+  <string name="link_desktop">For computers</string>
+  <string name="compare">Compare the models</string>
+  <string name="link_bug">Report a bug</string>
+  <string name="advised">RECOMMENDED</string>
+  <string name="which_model">The model is what turns speech into text; one is enough. Choose your language, and the best model for it comes first.</string>
+  <plurals name="errors">
+    <item quantity="one">%d error per 100 words</item>
+    <item quantity="other">%d errors per 100 words</item>
+  </plurals>
+</resources>

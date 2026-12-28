@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="match_parent" android:layout_height="wrap_content"
+  android:layout_marginTop="8dp" android:background="@drawable/card" android:gravity="center_vertical"
+  android:minHeight="80dp" android:orientation="horizontal" android:paddingStart="20dp"
+  android:paddingEnd="8dp">
+  <ImageView android:id="@+id/icon" android:layout_width="24dp" android:layout_height="24dp" />
+  <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+    android:layout_marginStart="16dp" android:layout_weight="1" android:orientation="vertical"
+    android:paddingVertical="12dp">
+    <TextView android:id="@+id/advised" android:layout_width="match_parent"
+      android:layout_height="wrap_content" android:fontFamily="sans-serif-medium"
+      android:text="@string/advised" android:textColor="@color/accent" android:textSize="12sp"
+      android:visibility="gone" />
+    <TextView android:id="@+id/title" android:layout_width="match_parent"
+      android:layout_height="wrap_content" android:textColor="@color/text"
+      android:textSize="16sp" />
+    <TextView android:id="@+id/about" android:layout_width="match_parent"
+      android:layout_height="wrap_content" android:textColor="@color/dim"
+      android:textSize="14sp" />
+    <ProgressBar android:id="@+id/progress" style="@android:style/Widget.Material.ProgressBar.Horizontal"
+      android:layout_width="match_parent" android:layout_height="8dp" android:layout_marginTop="4dp" android:max="1000"
+      android:visibility="gone" />
+  </LinearLayout>
+  <TextView android:id="@+id/size" android:layout_width="wrap_content"
+    android:layout_height="wrap_content" android:layout_marginHorizontal="12dp"
+    android:textColor="@color/dim" android:textSize="14sp" />
+  <ImageView android:id="@+id/trash" android:layout_width="48dp" android:layout_height="48dp"
+    android:background="?android:attr/selectableItemBackgroundBorderless"
+    android:contentDescription="@string/delete" android:scaleType="center"
+    android:src="@drawable/trash" android:visibility="gone" />
+</LinearLayout>
