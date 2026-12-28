@@ -19,12 +19,9 @@
   </plurals>
   <string name="size">%1$d MB</string>
   <string name="dictate">Dictate</string>
-  <string name="link_github">GitHub</string>
-  <string name="link_desktop">For computers</string>
-  <string name="compare">Compare the models</string>
-  <string name="link_bug">Report a bug</string>
+  <string name="link_github">Star Wavo on GitHub</string>
+  <string name="compare">Compare</string>
   <string name="advised">RECOMMENDED</string>
-  <string name="which_model">The model is what turns speech into text; one is enough. Choose your language, and the best model for it comes first.</string>
   <plurals name="errors">
     <item quantity="one">%d error per 100 words</item>
     <item quantity="other">%d errors per 100 words</item>

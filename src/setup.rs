@@ -14,12 +14,10 @@ use crate::android::{
 use crate::button;
 use crate::models::{self, Status};
 
-/// The buttons under the logo and where they lead.
+/// The links and where they lead.
 const LINKS: &[(&str, &str)] = &[
   ("link_github", "https://github.com/vladkens/wavo-apk"),
-  ("link_desktop", "https://github.com/vladkens/wavo-app"),
   ("compare", "https://github.com/vladkens/wavo/blob/main/docs/models.md"),
-  ("link_bug", "https://github.com/vladkens/wavo-apk/issues"),
 ];
 const REFRESH_MS: i64 = 250;
 

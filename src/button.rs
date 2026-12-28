@@ -86,7 +86,6 @@ struct Button {
 }
 
 thread_local! {
-  #[expect(clippy::missing_const_for_thread_local, reason = "already const; clippy misreads the macro")]
   static BUTTON: RefCell<Option<Button>> = const { RefCell::new(None) };
 }
 
