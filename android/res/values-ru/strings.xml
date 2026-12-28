@@ -21,12 +21,9 @@
   </plurals>
   <string name="size">%1$d МБ</string>
   <string name="dictate">Диктовать</string>
-  <string name="link_github">GitHub</string>
-  <string name="link_desktop">Для компьютера</string>
-  <string name="compare">Сравнить модели</string>
-  <string name="link_bug">Нашёл ошибку</string>
+  <string name="link_github">Поставить звезду на GitHub</string>
+  <string name="compare">Сравнить</string>
   <string name="advised">СОВЕТУЮ</string>
-  <string name="which_model">Модель превращает речь в текст, хватит одной. Выбери свой язык, и лучшая для него будет первой.</string>
   <plurals name="errors">
     <item quantity="one">%d ошибка на 100 слов</item>
     <item quantity="few">%d ошибки на 100 слов</item>
